@@ -2,6 +2,14 @@
 
 以 React 18、Vite、React Router 與 Redux Toolkit 建立的寶可夢圖鑑。輸入英文名稱或圖鑑編號，查看圖片、屬性、能力值、身高、體重與特性。
 
+[開啟線上圖鑑](https://react-pokemon-pokedex-tomz12321.netlify.app/)
+
+## ROADMAP
+
+- **早期重構** — 遷移至 Vite，導入 Redux Toolkit，逐步分離查詢與導頁邏輯。設計背景見 [狀態管理筆記](doc/refactor_guide/v0_1_1/refactor-notes.md)與[介面重構筆記](doc/refactor_guide/v0_1_2/refactor-notes.md)。
+- **v0.2.0 已發布** — 改善手機版搜尋與詳情版面，加入名稱與編號共用快取、錯誤重試及能力值橫條。功能展示見[宣傳片分鏡與製作紀錄](doc/refactor_guide/v0_2_0/promotion.md)。
+- **發布後維護** — `develop` 已更新瀏覽器相容性資料及維護流程。下一步建議補上 Netlify 的單頁應用路由回退，驗證直接開啟與重新整理 `/pokemon/pikachu` 都能顯示詳情。
+
 ## 本機開發
 
 使用 Node.js 22 或以上與 Yarn Classic（1.x）。

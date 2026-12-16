@@ -12,6 +12,9 @@
 /build
 /dist
 
+# Local promotional videos
+/promotion/video/**/*.mp4
+
 # misc
 .DS_Store
 .env.local
